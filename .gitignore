@@ -1,0 +1,9 @@
+# Arquivos a ignorar
+.DS_Store
+.env.local
+.env.*.local
+*.log
+.vscode
+.idea
+node_modules
+vendor
